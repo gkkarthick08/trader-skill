@@ -1,0 +1,2 @@
+symbol,status,note,range_high,range_low,qty,entry_time,entry,stop,target,exit_time,exit,costs,net
+BOSCHLTD,traded,target,2900.0,2770.0,3,10:00,2906.45,2770.0,3179.36,15:05,3177.77,47.3,766.64
