@@ -1,0 +1,101 @@
+symbol,data_date,close,value_cr,above_50avg,vol_ratio,range_ratio,score,reason,eligible,picked,saved_at,version
+ABB,2026-12-24,7570.0,186,True,0.61,0.5,0.3,volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+ADANIENSOL,2026-12-24,1258.0,329,False,1.93,1.74,3.36,below 50-day average,False,False,2026-12-25 14:25:02,v1
+ADANIENT,2026-12-24,2286.8,1334,False,0.5,1.11,0.56,below 50-day average; volume not high,False,False,2026-12-25 14:25:02,v1
+ADANIGREEN,2026-12-24,1072.2,502,False,1.18,1.69,1.99,below 50-day average; volume not high,False,False,2026-12-25 14:25:02,v1
+ADANIPORTS,2026-12-24,1797.3,514,False,0.84,1.41,1.18,below 50-day average; volume not high,False,False,2026-12-25 14:25:02,v1
+ADANIPOWER,2026-12-24,191.0,625,False,1.28,1.35,1.73,below 50-day average,False,False,2026-12-25 14:25:02,v1
+AMBUJACEM,2026-12-24,327.9,95,False,1.57,1.13,1.77,low traded value; below 50-day average,False,False,2026-12-25 14:25:02,v1
+APOLLOHOSP,2026-12-24,9457.5,324,True,0.79,1.32,1.04,volume not high,False,False,2026-12-25 14:25:02,v1
+ASIANPAINT,2026-12-24,2470.0,210,False,0.32,1.09,0.35,below 50-day average; volume not high,False,False,2026-12-25 14:25:02,v1
+DMART,2026-12-24,3430.0,125,True,0.68,0.78,0.53,volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+AXISBANK,2026-12-24,1393.3,847,True,0.7,0.49,0.34,volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+BSE,2026-12-24,4251.0,1517,True,0.39,0.83,0.32,volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+BAJAJ-AUTO,2026-12-24,10385.0,409,False,0.6,0.62,0.37,below 50-day average; volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+BAJFINANCE,2026-12-24,1075.0,685,True,0.49,0.63,0.31,volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+BAJAJFINSV,2026-12-24,1823.7,183,True,0.31,0.52,0.16,volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+BAJAJHLDNG,2026-12-24,11376.0,81,True,0.25,0.85,0.21,low traded value; volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+BANKBARODA,2026-12-24,294.5,342,True,0.28,0.45,0.13,volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+BEL,2026-12-24,412.4,538,True,1.5,2.08,3.12,passed all checks,True,True,2026-12-25 14:25:02,v1
+BPCL,2026-12-24,291.8,162,False,0.67,0.76,0.51,below 50-day average; volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+BHARTIARTL,2026-12-24,1940.0,1293,False,1.05,1.52,1.6,below 50-day average; volume not high,False,False,2026-12-25 14:25:02,v1
+BOSCHLTD,2026-12-24,2900.0,535,True,3.95,3.45,13.63,passed all checks,True,True,2026-12-25 14:25:02,v1
+BRITANNIA,2026-12-24,4691.6,164,False,0.32,1.01,0.32,below 50-day average; volume not high,False,False,2026-12-25 14:25:02,v1
+CGPOWER,2026-12-24,777.9,224,False,0.64,1.17,0.75,below 50-day average; volume not high,False,False,2026-12-25 14:25:02,v1
+CANBK,2026-12-24,123.74,338,False,0.46,0.45,0.21,below 50-day average; volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+CHOLAFIN,2026-12-24,1743.1,253,True,0.98,1.01,0.99,volume not high,False,False,2026-12-25 14:25:02,v1
+CIPLA,2026-12-24,1536.6,304,True,0.93,0.93,0.86,volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+COALINDIA,2026-12-24,383.0,281,False,0.51,0.6,0.31,below 50-day average; volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+CUMMINSIND,2026-12-24,4219.7,208,False,0.53,1.22,0.65,below 50-day average; volume not high,False,False,2026-12-25 14:25:02,v1
+DLF,2026-12-24,779.2,186,True,0.4,0.84,0.34,volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+DIVISLAB,2026-12-24,12929.0,680,True,0.71,0.7,0.5,volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+DRREDDY,2026-12-24,1329.5,365,False,0.98,0.56,0.55,below 50-day average; volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+EICHERMOT,2026-12-24,8335.0,363,True,0.39,0.61,0.24,volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+ETERNAL,2026-12-24,407.15,909,True,0.47,0.69,0.32,volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+GAIL,2026-12-24,180.61,245,True,0.27,0.92,0.25,volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+GODREJCP,2026-12-24,847.0,123,False,0.51,1.28,0.65,below 50-day average; volume not high,False,False,2026-12-25 14:25:02,v1
+GRASIM,2026-12-24,3123.4,198,True,1.21,0.71,0.86,movement not high,False,False,2026-12-25 14:25:02,v1
+HCLTECH,2026-12-24,1394.0,516,False,0.42,0.88,0.37,below 50-day average; volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+HDFCAMC,2026-12-24,2620.0,179,True,0.83,0.86,0.71,volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+HDFCBANK,2026-12-24,859.8,2180,True,0.56,0.71,0.4,volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+HDFCLIFE,2026-12-24,583.15,135,True,0.31,0.72,0.22,volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+HINDALCO,2026-12-24,919.55,516,True,0.52,0.49,0.25,volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+HAL,2026-12-24,5678.0,671,True,0.53,0.81,0.43,volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+HINDUNILVR,2026-12-24,2125.0,409,True,0.55,1.69,0.93,volume not high,False,False,2026-12-25 14:25:02,v1
+HINDZINC,2026-12-24,534.4,166,False,0.32,0.41,0.13,below 50-day average; volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+POWERINDIA,2026-12-24,30700.0,347,True,0.63,0.78,0.49,volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+HYUNDAI,2026-12-24,1825.9,149,False,0.37,0.77,0.28,below 50-day average; volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+ICICIBANK,2026-12-24,1630.0,1910,True,0.67,0.61,0.41,volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+ITC,2026-12-24,296.5,406,True,0.97,1.55,1.5,volume not high,False,False,2026-12-25 14:25:02,v1
+IOC,2026-12-24,146.69,153,True,0.83,0.47,0.39,volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+IRFC,2026-12-24,77.04,77,False,1.49,0.52,0.77,low traded value; below 50-day average; movement not high,False,False,2026-12-25 14:25:02,v1
+INFY,2026-12-24,1083.5,1264,False,0.53,0.91,0.48,below 50-day average; volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+INDIGO,2026-12-24,5300.0,506,False,1.69,1.77,2.99,below 50-day average,False,False,2026-12-25 14:25:02,v1
+JSWSTEEL,2026-12-24,1309.4,227,True,0.52,1.08,0.56,volume not high,False,False,2026-12-25 14:25:02,v1
+JINDALSTEL,2026-12-24,1086.7,77,False,0.8,0.79,0.63,low traded value; below 50-day average; volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+JIOFIN,2026-12-24,203.1,218,False,0.73,0.67,0.49,below 50-day average; volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+KOTAKBANK,2026-12-24,510.0,752,True,0.58,0.76,0.44,volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+LTM,2026-12-24,4108.0,191,False,0.99,0.68,0.67,below 50-day average; volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+LT,2026-12-24,4220.0,727,True,0.58,1.1,0.64,volume not high,False,False,2026-12-25 14:25:02,v1
+M&M,2026-12-24,3442.0,630,True,0.87,1.06,0.92,volume not high,False,False,2026-12-25 14:25:02,v1
+MARUTI,2026-12-24,13231.0,493,True,0.69,1.15,0.79,volume not high,False,False,2026-12-25 14:25:02,v1
+MAXHEALTH,2026-12-24,1095.2,219,True,1.08,1.32,1.43,volume not high,False,False,2026-12-25 14:25:02,v1
+MAZDOCK,2026-12-24,1873.3,182,False,0.4,0.94,0.38,below 50-day average; volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+MUTHOOTFIN,2026-12-24,2472.0,256,False,1.21,1.33,1.61,below 50-day average,False,False,2026-12-25 14:25:02,v1
+NTPC,2026-12-24,316.2,321,False,0.82,1.52,1.25,below 50-day average; volume not high,False,False,2026-12-25 14:25:02,v1
+NESTLEIND,2026-12-24,1281.5,141,True,1.01,0.74,0.75,volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+ONGC,2026-12-24,216.54,212,False,0.58,1.07,0.62,below 50-day average; volume not high,False,False,2026-12-25 14:25:02,v1
+PIDILITIND,2026-12-24,1581.0,135,True,0.24,1.3,0.31,volume not high,False,False,2026-12-25 14:25:02,v1
+POLYCAB,2026-12-24,7085.0,234,False,0.68,0.77,0.52,below 50-day average; volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+PFC,2026-12-24,304.8,187,False,0.95,0.57,0.54,below 50-day average; volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+POWERGRID,2026-12-24,267.8,280,True,0.49,1.11,0.54,volume not high,False,False,2026-12-25 14:25:02,v1
+PNB,2026-12-24,142.49,366,True,0.65,0.7,0.45,volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+RELIANCE,2026-12-24,1228.8,1998,False,0.56,0.52,0.29,below 50-day average; volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+SBILIFE,2026-12-24,1739.5,162,False,0.49,0.63,0.31,below 50-day average; volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+MOTHERSON,2026-12-24,164.0,363,True,0.22,0.45,0.1,volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+SHRIRAMFIN,2026-12-24,872.3,911,False,0.29,0.37,0.11,below 50-day average; volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+ENRIN,2026-12-24,3320.2,214,True,0.16,0.83,0.13,volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+SIEMENS,2026-12-24,3725.0,142,True,0.55,0.86,0.47,volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+SOLARINDS,2026-12-24,19440.0,243,False,0.3,0.64,0.19,below 50-day average; volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+SBIN,2026-12-24,1092.0,1149,True,0.6,0.45,0.27,volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+SUNPHARMA,2026-12-24,2130.5,569,True,0.41,0.65,0.27,volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+TVSMOTOR,2026-12-24,4240.0,364,False,0.28,0.58,0.16,below 50-day average; volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+TATACAP,2026-12-24,337.0,43,True,0.28,0.81,0.23,low traded value; volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+TCS,2026-12-24,2474.9,901,False,0.55,0.75,0.41,below 50-day average; volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+TATACONSUM,2026-12-24,1140.0,131,True,0.32,1.14,0.36,volume not high,False,False,2026-12-25 14:25:02,v1
+TMCV,2026-12-24,401.1,287,False,0.35,0.68,0.24,below 50-day average; volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+TMPV,2026-12-24,249.75,268,False,0.66,0.91,0.6,below 50-day average; volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+TATAPOWER,2026-12-24,316.9,158,False,0.72,1.44,1.04,below 50-day average; volume not high,False,False,2026-12-25 14:25:02,v1
+TATASTEEL,2026-12-24,158.41,410,False,0.52,0.88,0.46,below 50-day average; volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+TECHM,2026-12-24,890.7,516,False,0.8,1.29,1.03,below 50-day average; volume not high,False,False,2026-12-25 14:25:02,v1
+TITAN,2026-12-24,4776.0,524,True,0.31,0.81,0.25,volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+TORNTPHARM,2026-12-24,5115.0,176,True,0.45,0.72,0.32,volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+TRENT,2026-12-24,3211.0,462,True,0.46,0.58,0.27,volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+ULTRACEMCO,2026-12-24,11797.0,291,False,0.68,0.91,0.62,below 50-day average; volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+UNIONBANK,2026-12-24,196.44,333,False,0.5,0.5,0.25,below 50-day average; volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+VBL,2026-12-24,418.2,186,False,1.01,0.85,0.86,below 50-day average; volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+VAML,2026-12-24,349.85,463,False,0.52,0.4,0.21,below 50-day average; volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+VEDL,2026-12-24,222.0,213,False,0.45,0.45,0.2,below 50-day average; volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+IDEA,2026-12-24,10.83,341,False,0.82,0.73,0.6,below 50-day average; volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
+WIPRO,2026-12-24,182.13,199,False,0.49,1.21,0.59,below 50-day average; volume not high,False,False,2026-12-25 14:25:02,v1
+ZYDUSLIFE,2026-12-24,1310.2,169,True,0.2,0.7,0.14,volume not high; movement not high,False,False,2026-12-25 14:25:02,v1
